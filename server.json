@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.martindfarre/artifactos",
+  "description": "Save, version & share AI-generated HTML artifacts (canvases, dashboards, apps) as links.",
+  "version": "1.0.0",
+  "websiteUrl": "https://artifactos.studio",
+  "repository": { "url": "https://github.com/martindfarre/artifactos", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://artifactos.studio/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your ArtifactOS connection key, aos_...> — create one in Settings → Developers.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
